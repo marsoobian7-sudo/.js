@@ -1,0 +1,8 @@
+{
+  "name": "stratum-bridge",
+  "version": "1.0.0",
+  "main": "remote-bridge.js",
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
